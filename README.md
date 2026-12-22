@@ -18,9 +18,9 @@
 
 ![Hidtop 1](./assets/screenshots-1.jpg)
 
-Hidtop is a lightweight macOS menu bar utility that hides windows and reveals the desktop with a global shortcut. Use it when you need to clear the screen, reach files on the desktop, or stay focused on the app in front of you.
+Hidtop — Hide Windows, Show Desktop Instantly
 
-Press **Option + D** to hide currently visible regular apps. Press **Option + Shift + D** to keep the current app and hide everything else. Shortcuts can be customized, and Hidtop can launch at login or run from the menu bar only.
+Inspired by the Windows `Win + D` shortcut, Hidtop brings the familiar Show Desktop experience to macOS. Use global keyboard shortcuts to quickly hide windows, show your desktop, and restore them anytime.
 
 ## Features
 
